@@ -1,0 +1,28 @@
+---
+layout: portfolio
+---
+{% capture portfolio_content %}{% include_relative README.md %}{% endcapture %}
+{% assign intro_and_work = portfolio_content | split: '## Projects' %}
+{% assign work_and_about = intro_and_work[1] | split: '## About' %}
+{% assign projects = work_and_about[0] | split: '### ' %}
+<main class="shell">
+  <section class="hero" aria-labelledby="jeremy-huhta">
+    <div class="hero-copy">
+      {{ intro_and_work[0] | markdownify }}
+    </div>
+    <img class="hero-portrait" src="{{ '/assets/img/headshot_circle.png' | relative_url }}" width="313" height="313" alt="Portrait of Jeremy Huhta">
+  </section>
+  <section class="work" aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <div class="projects">
+      {% for project in projects offset: 1 %}
+        <article class="project">
+          {{ project | prepend: '### ' | markdownify }}
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="about" aria-labelledby="about">
+    {{ work_and_about[1] | prepend: '## About' | markdownify }}
+  </section>
+</main>

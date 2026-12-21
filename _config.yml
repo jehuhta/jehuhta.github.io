@@ -1,4 +1,3 @@
 title: Jeremy Huhta
-logo: assets/img/headshot_circle.png
-show_downloads: false
-theme: jekyll-theme-architect
+description: Portfolio in data engineering, machine learning, and embedded systems.
+markdown: kramdown

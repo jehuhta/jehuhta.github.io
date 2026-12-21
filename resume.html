@@ -1,0 +1,15 @@
+---
+layout: portfolio
+title: Resume
+permalink: /resume/
+---
+{% assign resume_pdf = '/assets/documents/jeremy-huhta-resume.pdf' | relative_url %}
+<main class="shell resume" aria-labelledby="resume-title">
+  <div class="resume-heading">
+    <h1 id="resume-title">Resume</h1>
+    <a href="{{ resume_pdf }}" download>Download PDF</a>
+  </div>
+  <object class="resume-preview" data="{{ resume_pdf }}" type="application/pdf" aria-label="Jeremy Huhta’s resume PDF">
+    <p><a href="{{ resume_pdf }}">Open Jeremy Huhta’s resume PDF</a></p>
+  </object>
+</main>

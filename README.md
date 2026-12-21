@@ -1,104 +1,82 @@
-<div align="center">
+# Jeremy Huhta
 
-<img width="213" height="213" alt="headshot_circle" src="https://github.com/user-attachments/assets/35d26cf6-e595-44b7-bb9d-aeb5a70d113b" />
+Data engineering, machine learning, and embedded systems
 
+I build systems that turn sensor readings and operational data into models, dashboards, and tools people can use.
 
- <h3><i>ML Engineer • Data Engineer/Analyst • Robotics & Systems Engineering</i></h3>
+[GitHub](https://github.com/jehuhta) · [LinkedIn](https://www.linkedin.com/in/jeremy-huhta/)
 
- <br>
-  
-  <p>Portfolio showcasing projects in data engineering, automation, robotics, and applied software systems.</p>
-</div>
+## Projects
 
-<br>
-<hr>
+### [Bunnycam](https://github.com/jehuhta/Bunnycam__Rabbit_Monitoring_System)
 
-<h2><ins>Projects</ins></h2>
-<table>
-  <tr>
-    <td width="70%">
-      <h3><a href="https://github.com/jehuhta/Bunnycam__Rabbit_Monitoring_System">Bunnycam - Rabbit Monitoring System</a></h3>
-       <p>A computer vision system built to detect early signs of GI stasis in pet rabbits — a condition that can be fatal within hours. Using a custom-trained YOLO11s model on ~3,500 manually        annotated images, the system monitors litter box visits 24/7 and sends phone alerts when intervention may be needed, all running on a self-hosted Raspberry Pi with no third-party cloud         required.</p>
-      <img src="https://img.shields.io/badge/Machine%20Learning-white"/>
-      <img src="https://img.shields.io/badge/Data%20Engineering-orange"/>
-      <img src="https://img.shields.io/badge/End--to--end-green"/>
-      <img src="https://img.shields.io/badge/Data%20Analytics-yellow"/>
-      <img src="https://img.shields.io/badge/IoT-blue"/>
-    </td>
-    <td width="30%">
-      <img src="https://github.com/user-attachments/assets/70868c88-085c-44b0-8d68-45f6116eae81" width="200"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%">
-      <h3><a href="https://github.com/jehuhta/Autonomous_Rover_Outdoor">LIDAR & Computer Vision Autonomous Rover</a></h3>
-      <p>A student-built outdoor robotics platform capable of autonomous GPS waypoint navigation across real-world terrain. The system integrates embedded hardware, sensor telemetry, and a            modular software architecture designed as a foundation for future LIDAR, SLAM, and computer vision expansion.</p>
-      <img src="https://img.shields.io/badge/Machine%20Learning-white"/>
-      <img src="https://img.shields.io/badge/Data%20Engineering-orange"/>
-      <img src="https://img.shields.io/badge/Robotics-purple"/>
-      <img src="https://img.shields.io/badge/Azure-blue"/>
-      <img src="https://img.shields.io/badge/IoT-blue"/>
-    </td>
-    <td width="30%">
-      <img src="https://github.com/user-attachments/assets/53bcd4b0-b0f5-4169-9bac-c47ee5a35b5f" width="200"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%">
-      <h3><a href="https://github.com/jehuhta/Electricity_Meter_Anomaly_Pipeline">ETL Pipeline - Validation & Correcting Municipal SMART-Meter Electricity</a></h3>
-      <p>A prototype ETLC pipeline built to validate and correct anomalous electricity meter readings from Landis+Gyr AIM and Linkware Generis systems before transmission to the Finnish              Datahub. Implements interpolation and extrapolation estimation logic in compliance with the Finnish Principles of Electricity Metering 2024, with a PowerBI dashboard for anomaly                monitoring and pipeline telemetry.</p>
-      <img src="https://img.shields.io/badge/Data%20Analytics-yellow"/>
-      <img src="https://img.shields.io/badge/Data%20Engineering-orange"/>
-      <img src="https://img.shields.io/badge/Azure%20-blue"/>
-    </td>
-    <td width="30%">
-      <img src="https://github.com/user-attachments/assets/746ef599-3e73-41a0-9b16-1c1e62144633" width="200"/>
-    </td>
-  </tr>
-</table>
+*Computer vision · Raspberry Pi 5 · ESP32 · ONNX*
 
-<hr>
+A self-hosted system for tracking two pet rabbits’ litter-box visits. Two ESP32 cameras send snapshots to a Raspberry Pi 5, where a pilot detector identifies rabbits and a browser dashboard shows recent activity and observed visit durations.
 
-<h2><ins>About</ins></h2>
-<p>
-  I'm a developer focused on building practical systems in data engineering & machine learning.
-  My projects are typically supplemented with embedded robotics, automation, and end-to-end systems.
-</p>
-<p>My work emphasizes:</p>
-<ul>
-  <li>Data Analytics</li>
-  <li>Data Engineering</li>
-  <li>Classic & Computer Vision Machine Learning</li>
-  <li>ETL, ELTL Pipelines</li>
-  <li>Cloud Data Engineering Solutions</li>
-</ul>
+I built the workflow from capture to model deployment. The browser tools let me review detections, label frames, and export training datasets. After training on a desktop, I can upload an ONNX model and assign it to either camera.
 
-<hr>
+![Bunnycam Retro Pixel dashboard with mock bunny frames in both camera previews](assets/img/bunnycam-dashboard.webp)
+![Bunnycam Retro Pixel annotation editor showing demo rabbit labels](assets/img/bunnycam-annotator.png)
+![Bunnycam Retro Pixel filters for camera, time range, and model confidence](assets/img/bunnycam-filters.png)
+![Bunnycam Retro Pixel settings for model deployment, storage health, and detection confidence](assets/img/bunnycam-settings.webp)
 
-<h2><ins>Technical Focus</ins></h2>
-<ul>
-  <li>Python (Pandas, NumPy, Flask, Pyspark)</li>
-  <li>Cloud Systems (Databricks, Azure)</li>
-  <li>SQL (Postgre, DuckDB)</li>
-  <li>Arduino C</li>
-  <li>CAD (Fusion 360)</li>
-  <li>Data engineering & ETL systems</li>
-  <li>Machine learning</li>
-  <li>Embedded systems & robotics</li>
-  <li>PowerBI, Seaborn, Gradio</li>
-  <li>Automation and scripting tools</li>
-</ul>
+### [Frostbumps Job Queue Prototype](https://github.com/jehuhta/Frostbumps-Job-Queue-Prototype)
 
-<hr>
+*Data engineering · Machine learning · SQLite · Streamlit*
 
-<h2><ins>Contact / Portfolio</ins></h2>
-<p>More information and additional projects:</p>
-<h3><a href="https://github.com/jehuhta">https://github.com/jehuhta</a></h3>
-<h3><a href="https://github.com/jehuhta">https://www.linkedin.com/in/jeremy-huhta</a></h3>
+A prototype that replays road-scanner recordings and flags stretches where the model predicts frost bumps. A Python worker pulls recordings from a SQLite-backed FIFO queue, cleans the sensor data, builds features, and saves predictions for inspection.
 
-<hr>
+The queue uses content hashes to skip duplicate recordings and requeues stalled jobs so a worker can retry them. A Streamlit dashboard shows queue status, recording warnings, and flagged road segments on a map.
 
-<div align="center">
+![Frostbumps prototype architecture showing the recording generator, parallel workers, job queue, dashboard, and ntfy monitoring](assets/img/frostbumps-pipeline.webp)
+![Frostbumps worker slide showing FIFO job claiming, file deduplication, and model inference](assets/img/frostbumps-workers.webp)
+![Frostbumps model evaluation slide with classification metrics, a confusion matrix, and false positives](assets/img/frostbumps-model-testing.webp)
+![Proposed Frostbumps cloud deployment with PostgreSQL, blob storage, Docker, and Kubernetes](assets/img/frostbumps-deployment.webp)
 
+The proposed deployment uses PostgreSQL and blob storage to share data across machines, with Docker containers running on Kubernetes.
 
-</div>
+### [Autonomous Outdoor Rover](https://github.com/jehuhta/Autonomous_Rover_Outdoor)
+
+*Robotics · Embedded systems · GPS navigation*
+
+A student-built rover that follows GPS waypoints on outdoor terrain. It combines embedded hardware, sensor telemetry, and modular navigation software designed to support future LiDAR, SLAM, and computer vision work.
+
+<video class="project-video" controls playsinline preload="none" width="478" height="850" poster="assets/img/outdoor-rover-video-thumbnail.webp" aria-label="Outdoor rover driving demonstration">
+  <source src="assets/video/outdoor-rover-demo.mp4" type="video/mp4">
+</video>
+
+[Watch the rover demo on Google Drive](https://drive.google.com/file/d/1eCOzFyEx8hW3prvHlIMfsB_pQN1z7qxf/view)
+
+![Rover system architecture showing PX4, the Raspberry Pi 5 companion computer, sensors, and QGroundControl](assets/img/outdoor-rover-architecture.webp)
+![Cover of the Gazebo, QGroundControl, and PX4 SITL setup guide for Windows](assets/img/outdoor-rover-setup-guide.webp)
+
+### [Electricity Meter Anomaly Pipeline](https://github.com/jehuhta/Electricity_Meter_Anomaly_Pipeline)
+
+*ETL · Smart metering · Azure · Power BI*
+
+A prototype that validates electricity readings from Landis+Gyr AIM and Linkware Generis before transmission to Finland’s Datahub. It uses interpolation and extrapolation to estimate anomalous readings, with the Finnish Principles of Electricity Metering 2024 as a reference. A Power BI dashboard tracks anomalies and pipeline telemetry.
+
+![Electricity meter dashboard comparing readings across validation and estimation stages](assets/img/meter-pipeline.webp)
+![Power BI overview comparing anomalous meter readings before and after estimation](assets/img/meter-overview.webp)
+![Normal-day estimation example excluding a historical reading taken on a holiday](assets/img/meter-normal-day-estimation.webp)
+![Holiday estimation example using the designated reference weekday to select historical readings](assets/img/meter-holiday-estimation.webp)
+
+### [NYC Taxi Trips and Demand Forecasting](https://github.com/jehuhta/taxi_trips_project)
+
+*Data engineering · Databricks · Delta Lake · Power BI*
+
+I built a Databricks lakehouse that combines NYC Green Taxi trip records with calendar and taxi-zone data. A random forest regressor forecasts daily pickup counts by taxi zone, and a Power BI map lets users explore those forecasts by date and borough.
+
+![Power BI map of forecast NYC green taxi trips with date and borough filters](assets/img/nyc-taxi-dashboard.webp)
+![Dimensional model linking date and borough dimensions to trip and forecast facts](assets/img/nyc-taxi-data-model.webp)
+![Databricks orchestration workflow connecting ingestion and model notebooks to Power BI](assets/img/nyc-taxi-orchestration.webp)
+[![Open the Databricks Random Forest Regressor learning diary](assets/img/nyc-taxi-learning-diary.webp)](https://docs.google.com/document/d/1vd44S6LwjXEsB4EZTeoco-jZibW6Q4Y4F33sPFp6GXU/edit?usp=sharing)
+
+## About
+
+I work across data engineering, machine learning, and embedded systems. I’m particularly interested in the parts that connect them, from data quality and model evaluation to deployment and monitoring.
+
+- **Data engineering and analytics** · Python, pandas, NumPy, PySpark, PostgreSQL, DuckDB, Databricks, Azure, Power BI, Seaborn
+- **Machine learning and applications** · Classical machine learning, computer vision, Flask, Gradio
+- **Embedded systems and robotics** · Arduino C, sensor integration, Fusion 360
