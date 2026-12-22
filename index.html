@@ -5,19 +5,47 @@ layout: portfolio
 {% assign intro_and_work = portfolio_content | split: '## Projects' %}
 {% assign work_and_about = intro_and_work[1] | split: '## About' %}
 {% assign projects = work_and_about[0] | split: '### ' %}
-<main class="shell">
+<main class="shell" id="main-content">
   <section class="hero" aria-labelledby="jeremy-huhta">
     <div class="hero-copy">
       {{ intro_and_work[0] | markdownify }}
+      <a class="primary-link" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
     </div>
     <img class="hero-portrait" src="{{ '/assets/img/headshot_circle.png' | relative_url }}" width="313" height="313" alt="Portrait of Jeremy Huhta">
   </section>
   <section class="work" aria-labelledby="projects">
     <h2 id="projects">Projects</h2>
+    <nav class="project-index" aria-label="Jump to a project">
+      {% for project in projects offset: 1 %}
+        {% assign title = project | split: ']' | first | remove_first: '[' %}
+        <a href="#{{ title | slugify }}">{{ title | escape }}</a>
+      {% endfor %}
+    </nav>
     <div class="projects">
       {% for project in projects offset: 1 %}
-        <article class="project">
-          {{ project | prepend: '### ' | markdownify }}
+        {% assign title = project | split: ']' | first | remove_first: '[' %}
+        {% assign blocks = project | strip | split: '
+
+' %}
+        {% assign story = blocks | first | prepend: '### ' %}
+        {% assign media = '' %}
+        {% for block in blocks offset: 1 %}
+          {% assign first_two = block | slice: 0, 2 %}
+          {% assign first_three = block | slice: 0, 3 %}
+          {% assign first_six = block | slice: 0, 6 %}
+          {% if first_two == '![' or first_three == '[![' or first_six == '<video' %}
+            {% capture media %}{{ media }}
+
+{{ block }}{% endcapture %}
+          {% else %}
+            {% capture story %}{{ story }}
+
+{{ block }}{% endcapture %}
+          {% endif %}
+        {% endfor %}
+        <article class="project" id="{{ title | slugify }}" aria-label="{{ title | escape }}">
+          <div class="project-copy">{{ story | markdownify }}</div>
+          <div class="project-media">{{ media | markdownify }}</div>
         </article>
       {% endfor %}
     </div>
