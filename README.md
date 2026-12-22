@@ -19,7 +19,7 @@ I built the workflow from capture to model deployment. The browser tools let me 
 ![Bunnycam Retro Pixel dashboard with mock bunny frames in both camera previews](assets/img/bunnycam-dashboard.webp)
 ![Bunnycam Retro Pixel annotation editor showing demo rabbit labels](assets/img/bunnycam-annotator.png)
 ![Bunnycam Retro Pixel filters for camera, time range, and model confidence](assets/img/bunnycam-filters.png)
-![Bunnycam Retro Pixel settings for model deployment, storage health, and detection confidence](assets/img/bunnycam-settings.webp)
+![Bunnycam Retro Pixel scatterplot showing demo visits by elapsed time and duration for Aune and Dippi](assets/img/bunnycam-scatterplot.webp)
 
 ### [Frostbumps Job Queue Prototype](https://github.com/jehuhta/Frostbumps-Job-Queue-Prototype)
 
@@ -60,7 +60,7 @@ A prototype that validates electricity readings from Landis+Gyr AIM and Linkware
 ![Electricity meter dashboard comparing readings across validation and estimation stages](assets/img/meter-pipeline.webp)
 ![Power BI overview comparing anomalous meter readings before and after estimation](assets/img/meter-overview.webp)
 ![Normal-day estimation example excluding a historical reading taken on a holiday](assets/img/meter-normal-day-estimation.webp)
-![Holiday estimation example using the designated reference weekday to select historical readings](assets/img/meter-holiday-estimation.webp)
+[![Read the electricity meter validation and estimation documentation](assets/img/meter-documentation.webp)](https://docs.google.com/document/d/1OtizuEtqRzg5TBr8MwwEvUi5YeFXeIFcpfQGk8foo-I/edit?usp=sharing)
 
 ### [NYC Taxi Trips and Demand Forecasting](https://github.com/jehuhta/taxi_trips_project)
 
