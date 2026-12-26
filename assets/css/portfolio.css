@@ -68,7 +68,17 @@ a:focus-visible, video:focus-visible {
 
 .identity {
   color: var(--ink);
+  font: 750 clamp(1.25rem, 2vw, 1.5rem)/1.15 system-ui, sans-serif;
+  letter-spacing: -.055em;
   text-decoration: none;
+}
+
+@supports (background-clip: text) {
+  .identity {
+    background: linear-gradient(105deg, var(--ink) 25%, var(--accent));
+    background-clip: text;
+    color: transparent;
+  }
 }
 
 .identity:hover { color: var(--rosewater); }
