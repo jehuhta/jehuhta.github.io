@@ -240,36 +240,17 @@ p { margin: .85rem 0 0; }
 .project-media p > :first-child:nth-last-child(2) ~ img { aspect-ratio: auto; }
 .project-media a { align-self: start; border-radius: .45rem; }
 .project-media a:hover img { border-color: var(--project-accent); }
-.project-video { width: min(100%, 12rem); margin-inline: auto; }
 
-.project:has(.project-video) {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
-  grid-template-areas:
-    "copy copy"
-    "diagram diagram"
-    "demo guide";
-  gap: 1rem;
-  padding: clamp(1.15rem, 3vw, 2.4rem);
-  align-items: center;
+.project-media:has(> .project-video) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-
-.project:has(.project-video) .project-copy {
-  grid-area: copy;
-  padding: 0;
+.project-media:has(> .project-video) > p:first-child {
+  grid-column: 1 / -1;
 }
-
-.project-media:has(> .project-video) { display: contents; }
-.project-media:has(> .project-video) > p { grid-area: guide; }
-.project-media:has(> .project-video) > p:has(a) { grid-area: diagram; }
-.project-video { grid-area: demo; }
-
-@media (min-width: 50rem) {
-  .project:has(.project-video) {
-    grid-template-columns: minmax(0, 1fr) 9rem 12.5rem;
-    grid-template-areas:
-      "copy demo guide"
-      "diagram diagram diagram";
-  }
+.project-video,
+.project-media:has(> .project-video) > p:last-child img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
 }
 
 .about {
