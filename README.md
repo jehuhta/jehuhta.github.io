@@ -42,13 +42,14 @@ The proposed deployment uses PostgreSQL and blob storage to share data across ma
 
 A student-built rover that follows GPS waypoints on outdoor terrain. It combines embedded hardware, sensor telemetry, and modular navigation software designed to support future LiDAR, SLAM, and computer vision work.
 
+[![Rover system architecture showing PX4, the Raspberry Pi 5 companion computer, sensors, and QGroundControl](assets/img/outdoor-rover-architecture.webp)](assets/img/outdoor-rover-architecture.webp)
+
 <video class="project-video" controls playsinline preload="none" width="478" height="850" poster="assets/img/outdoor-rover-video-thumbnail.webp" aria-label="Outdoor rover driving demonstration">
   <source src="assets/video/outdoor-rover-demo.mp4" type="video/mp4">
 </video>
 
 [Watch the rover demo on Google Drive](https://drive.google.com/file/d/1eCOzFyEx8hW3prvHlIMfsB_pQN1z7qxf/view)
 
-![Rover system architecture showing PX4, the Raspberry Pi 5 companion computer, sensors, and QGroundControl](assets/img/outdoor-rover-architecture.webp)
 ![Cover of the Gazebo, QGroundControl, and PX4 SITL setup guide for Windows](assets/img/outdoor-rover-setup-guide.webp)
 
 ### [Electricity Meter Anomaly Pipeline](https://github.com/jehuhta/Electricity_Meter_Anomaly_Pipeline)
