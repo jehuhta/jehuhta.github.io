@@ -315,6 +315,10 @@ p { margin: .85rem 0 0; }
   font: .82rem/1.45 var(--mono);
 }
 
+@media (width > 50rem) {
+  :root { font-size: 80%; }
+}
+
 @media (max-width: 50rem) {
   .project { grid-template-columns: minmax(0, 1fr); }
   .project-media {
